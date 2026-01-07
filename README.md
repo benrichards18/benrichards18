@@ -9,9 +9,6 @@ I am an Information Technology student with a strong foundation in Java and web 
 
 ---
 
-
----
-
 ## 💬 Ask me about
 - Java  
 - HTML  
